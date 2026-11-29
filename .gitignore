@@ -1,0 +1,27 @@
+# Power BI : fichiers locaux, propres à chaque poste
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+~$*.pbix
+*.pbix.bak
+
+# Données : ne pas versionner les fichiers sources ni les exports (voir data/README.md)
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.xls
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environnements Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Éditeurs et systèmes
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
